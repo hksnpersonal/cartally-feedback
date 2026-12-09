@@ -1,0 +1,20 @@
+name: Suggest a correction
+description: A spec, price or running cost in the car library is wrong or out of date
+title: "Correction: "
+labels: [data]
+body:
+  - type: input
+    id: car
+    attributes: { label: Car id, description: "Shown in the link you came from, e.g. jaecoo" }
+    validations: { required: true }
+  - type: input
+    id: field
+    attributes: { label: What is wrong, description: "e.g. boot size, drive-away price, ANCAP rating" }
+    validations: { required: true }
+  - type: input
+    id: value
+    attributes: { label: Correct value }
+    validations: { required: true }
+  - type: input
+    id: source
+    attributes: { label: Source link, description: "Maker's site, review or spec sheet" }
